@@ -11,8 +11,8 @@ use Cartesian\Domain\Exception\InvalidInputException;
 echo "Memory at start: " . memory_get_usage() . " bytes" . PHP_EOL;
 
 // --- Prepare large arrays ---
-$array1 = range(1, 2);
-$array2 = range(1, 2);
+$array1 = range(1, 1000);
+$array2 = range(1, 1000);
 
 // --- Validate input ---
 $validator = new CartesianProductInputValidator();
